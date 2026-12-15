@@ -1,3 +1,4 @@
+---@class Main:OOGuideBase
 local guide = class("Main", LikeOO.OOGuideBase)
 
 -- 点击挑战首领
